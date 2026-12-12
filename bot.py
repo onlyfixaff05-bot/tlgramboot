@@ -8,7 +8,7 @@ async def start(message):
 	await message.reply(' مرحبا هذا هوا رابط البانل  https://whitlockfinancials.com/gefhegolnqnjiv')
 asyncio.run(dp.start_polling(bot))
 app=Flask(_name_)
-@app.route(/)
+@app.route('/')
 def hom
 return OK
 def run_flask():
