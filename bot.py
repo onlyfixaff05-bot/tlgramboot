@@ -12,5 +12,5 @@ app=Flask(_name_)
 def home():
  return 'OK'
 def run_flask():
- port=int(os.enviren.get(PORT,5000\))
+ port=int(os.enviroen.get(PORT,5000))
 	app.run('host=0.0.0.0port=port')
