@@ -9,7 +9,7 @@ async def start(message):
 asyncio.run(dp.start_polling(bot))
 app=Flask(_name_)
 @app.route('/')
-def home()
+def home():
 return 'OK'
 def run_flask():
  port=int(os.enviren.get(PORT\5000\))
